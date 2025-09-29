@@ -59,3 +59,9 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+### crear componenetes en liveware
+
+php artisan make:livewire posts.create-post //crea dentro de la carpeta livewire para mantener la organizacion
+php artisan make:livewire post.creat-post --inline //crea solo el controlador sin la vista
+ 

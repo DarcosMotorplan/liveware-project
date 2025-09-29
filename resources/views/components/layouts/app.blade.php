@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Livewire App - {{ $title ?? 'Página' }}</title>
     <script src="//unpkg.com/alpinejs" defer></script>
+    <script src="{{ asset('assets/js/app.js') }}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     @livewireStyles
     <style>
         body { font-family: 'Nunito', sans-serif; background-color: #f8fafc; }
@@ -27,11 +29,9 @@
             </div>
         </div>
     </nav>
-
     <main class="container">
         {{ $slot }}
     </main>
-
     @livewireScripts
 </body>
 </html>
